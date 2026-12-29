@@ -1,0 +1,7 @@
+{
+  "name": "agent-control-plane",
+  "private": true,
+  "dependencies": {
+    "@aws-sdk/client-lambda-microvms": "3.1152.0"
+  }
+}

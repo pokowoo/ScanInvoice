@@ -1,0 +1,10 @@
+metadata:
+  name: "Approved Lambda Runtime"
+  id: "CUSTOM_APPROVED_RUNTIME"
+  category: "GENERAL_SECURITY"
+definition:
+  cond_type: attribute
+  resource_types: [aws_lambda_function]
+  attribute: runtime
+  operator: within
+  value: ["nodejs22.x", "python3.13"]

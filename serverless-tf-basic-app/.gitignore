@@ -1,0 +1,9 @@
+node_modules/
+.terraform/
+*.tfstate
+*.tfstate.*
+*.zip
+terraform.tfvars
+invoice-001.jpg
+invoice-row.json
+expected.json

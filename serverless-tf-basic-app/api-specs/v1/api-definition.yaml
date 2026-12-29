@@ -1,0 +1,21 @@
+openapi: 3.0.0
+info:
+  title: Invoice Agent API
+  version: 1.0.0
+paths:
+  /documents:
+    post:
+      summary: Submit an invoice to the agent
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [documentId]
+              properties:
+                documentId:
+                  type: string
+      responses:
+        "200":
+          description: Document accepted for processing
